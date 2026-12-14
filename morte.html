@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stel.css">
+    <link rel="icon" href="Borcelle.png">
+  
+    <title>Ordo Realitas &bull; Rituais Tattoo</title>
+</head>
+<body>
+    <header>
+        <h2>Ordo Realitas</h2>
+         <details class="menu">
+                <summary>
+                    <span class="icone" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </summary>
+                <nav aria-label="NAVEGAÇÂO principal">
+                    <a href="index.html">inicio</a>
+                    
+                    <label><input type="checkbox" id="escuro">Modo Ocultista</label>
+
+                </nav>
+            </details>
+       
+    </header>
+
+<br>
+    <main id="inicio">
+        <section class="capaC">
+            <div class="chamada">
+                <small>Grimório de Morte</small>
+                <h1>Catalogo de <em>Morte</em></h1>
+                <a href="#catalogo" class="botao">Explorar Rituais</a>
+            </div>
+            <div class="foto-ritual">
+                <img src="morte.png" alt="Emblema Ordo Realitas">
+            </div>
+        </section>
+<br>
+<br>
+
+        <section id="catalogo">
+             <div class="cabecalho-secao">
+                <div class="titulo-grupo">
+                    
+                    <h2>Grimório de Tatuagens: Morte</h2>
+                </div>
+                <a href="index.html" class="link-catalogo">
+                    <span>Voltar a pagina inicial</span>
+                    <span class="seta" aria-hidden="true">&rarr;</span>
+                </a>
+            </div>
+            <div id="morte">
+
+                <article class="articleM"><!--card 01-->
+                    <div class="foto-ritual3">
+                        <img src="cicatrizacao.png" alt="Símbolo Cicatrização Acelerada">
+                    </div>
+                    <small>Ritual de Morte &bull; 1º Círculo</small>
+                    <h3>Cicatrização Acelerada</h3>
+                    <button type="button" commandfor="cicatrizacao" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="cicatrizacao" aria-labelledby="titulo-cicatrizacao">
+                        <small>MORTE &bull; 1º CÍRCULO</small>
+                        <h2 id="titulo-cicatrizacao">Cicatrização Acelerada</h2>
+                        <p>Acelera o fluxo do tempo sobre os ferimentos do alvo, fechando cortes e recuperando pontos de vida em instantes.</p>
+                        <button type="button" class="botao" commandfor="cicatrizacao" command="close">Fechar</button>
+                    </dialog>
+                </article><!--fim card 01-->
+
+                <article class="articleM"><!--card 02-->
+                    <div class="foto-ritual3">
+                        <img src="consumir Manancial.png" alt="Símbolo Consumir Manancial">
+                    </div>
+                    <small>Ritual de Morte &bull; 1º Círculo</small>
+                    <h3>Consumir Manancial</h3>
+                    <button type="button" commandfor="consumir-manancial" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="consumir-manancial" aria-labelledby="titulo-consumir-manancial">
+                        <small>MORTE &bull; 1º CÍRCULO</small>
+                        <h2 id="titulo-consumir-manancial">Consumir Manancial</h2>
+                        <p>Drena a vitalidade de plantas, pequenos animais ou matéria orgânica ao redor para restaurar sua própria energia vital.</p>
+                        <button type="button" class="botao" commandfor="consumir-manancial" command="close">Fechar</button>
+                    </dialog>
+                </article><!--fim card 02-->
+
+                <article class="articleM"><!--card 03-->
+                    <div class="foto-ritual3">
+                        <img src="definhar.png" alt="Símbolo Definhar">
+                    </div>
+                    <small>Ritual de Morte &bull; 1º Círculo</small>
+                    <h3>Definhar</h3>
+                    <button type="button" commandfor="definhar" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="definhar" aria-labelledby="titulo-definhar">
+                        <small>MORTE &bull; 1º CÍRCULO</small>
+                        <h2 id="titulo-definhar">Definhar</h2>
+                        <p>Faz o tempo correr mais rápido sobre o corpo do alvo, enfraquecendo seus músculos e deixando-o fatigado ou debilitado.</p>
+                        <button type="button" class="botao" commandfor="definhar" command="close">Fechar</button>
+                    </dialog>
+                </article><!--fim card 03-->
+
+                <article class="articleM">
+                    <div class="foto-ritual3">
+                        <img src="espirais da perdicao.png" alt="Símbolo Espirais da Perdição">
+                    </div>
+                    <small>Ritual de Morte &bull; 1º Círculo</small>
+                    <h3>Espirais da Perdição</h3>
+                    <button type="button" commandfor="espirais-perdicao" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="espirais-perdicao" aria-labelledby="titulo-espirais-perdicao">
+                        <small>MORTE &bull; 1º CÍRCULO</small>
+                        <h2 id="titulo-espirais-perdicao">Espirais da Perdição</h2>
+                        <p>Faz espirais de lodo e tempo girarem ao redor dos inimigos, atrapalhando seus movimentos e reduzindo a eficácia de seus ataques.</p>
+                        <button type="button" class="botao" commandfor="espirais-perdicao" command="close">Fechar</button>
+                    </dialog>
+                </article>
+
+                <article class="articleM">
+                    <div class="foto-ritual3">
+                        <img src="decadencia.png" alt="Símbolo Decadência">
+                    </div>
+                    <small>Ritual de Morte &bull; 2º Círculo</small>
+                    <h3>Decadência</h3>
+                    <button type="button" commandfor="decadencia" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="decadencia" aria-labelledby="titulo-decadencia">
+                        <small>MORTE &bull; 2º CÍRCULO</small>
+                        <h2 id="titulo-decadencia">Decadência</h2>
+                        <p>Provoca um envelhecimento súbito e corrosivo no alvo, ressecando tecidos e causando dano severo de Morte.</p>
+                        <button type="button" class="botao" commandfor="decadencia" command="close">Fechar</button>
+                    </dialog>
+                </article>
+
+                <article class="articleM">
+                    <div class="foto-ritual3">
+                        <img src="velocidade mortal.png" alt="Símbolo Velocidade Mortal">
+                    </div>
+                    <small>Ritual de Morte &bull; 2º Círculo</small>
+                    <h3>Velocidade Mortal</h3>
+                    <button type="button" commandfor="velocidade-mortal" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="velocidade-mortal" aria-labelledby="titulo-velocidade-mortal">
+                        <small>MORTE &bull; 2º CÍRCULO</small>
+                        <h2 id="titulo-velocidade-mortal">Velocidade Mortal</h2>
+                        <p>Distorce a percepção temporal do conjurador, concedendo ações extras e reflexos acelerados enquanto o lodo pulsa.</p>
+                        <button type="button" class="botao" commandfor="velocidade-mortal" command="close">Fechar</button>
+                    </dialog>
+                </article>
+
+            </div>
+
+        </section>
+
+        <br>
+        <br>
+
+    </main>
+<br>
+<br>
+    <footer>
+        <b>Ordo Realitas &bull; Rituais Tattoo</b>
+        <button commandfor="sessao" command="show-modal">Agendar Sessão</button>
+    </footer>
+
+    <dialog id="sessao" aria-labelledby="titulo-sessao">
+        <small>AGENDAMENTO SIGILOSO</small>
+        <h2 id="titulo-sessao">Como funciona a sessão?</h2>
+        <p>Atendimento exclusivo para agentes e ocultistas mediante hora marcada. Tinta ritualística esterilizada e traços de alta precisão.</p>
+        <button class="botao" commandfor="sessao" command="close">Fechar</button>
+    </dialog>
+</body>
+</html>
